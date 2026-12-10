@@ -4,3 +4,12 @@
 | --- | --- | --- |
 | Julia Makram | joliamakram30-creator | Created the repository, wrote the README, opened the three issues, and opened the first pull request |
 | Mariam Tarek | mariamtarek6-lab | Added as a collaborator on the repository |
+
+## Team Reflection
+
+Working on this project showed us how GitHub is used for real collaboration, not just for uploading finished work.
+We learned how to create a repository, organise tasks with issues, and make changes on a branch instead of editing the main files directly.
+The easiest step was creating the repository and writing the README, because it is mostly writing and the interface is clear.
+The most challenging step was the pull request and the review, since we had to understand why a change stays on a branch until someone reviews and merges it.
+We also learned to read each other's changes before merging, which made the review feel like a real part of the work.
+Overall, GitHub now feels less like a place to store files and more like a place where a team works together.
