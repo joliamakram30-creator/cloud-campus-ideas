@@ -1,6 +1,6 @@
 # Team Contributions
 
-| Name | Contribution |
-| --- | --- |
-| Julia Makram | Created the repository, wrote the README, opened the three issues, and opened the first pull request |
-| Mariam Tarek | Added as a collaborator on the repository |
+| Name | GitHub Username | Contribution |
+| --- | --- | --- |
+| Julia Makram | joliamakram30-creator | Created the repository, wrote the README, opened the three issues, and opened the first pull request |
+| Mariam Tarek | mariamtarek6-lab | Added as a collaborator on the repository |
