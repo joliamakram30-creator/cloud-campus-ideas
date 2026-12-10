@@ -15,6 +15,7 @@ Course notes, lecture slides and past exams are currently scattered across Whats
 ## Target Users
 - Students looking for materials for their courses.
 - Team members who upload and maintain the content.
+- Students who miss a lecture and need to quickly find its slides and notes.
 
 ## Benefits
 - Faster access to materials, especially before exams.
