@@ -3,7 +3,7 @@
 | Name | GitHub Username | Contribution |
 | --- | --- | --- |
 | Julia Makram | joliamakram30-creator | Created the repository, wrote the README, opened the three issues, and opened the first pull request |
-| Mariam Tarek | mariamtarek6-lab | Added as a collaborator on the repository |
+| Mariam Tarek | mariamtarek6-lab | Accepted the collaborator invite, opened Issue #5, created the feature/readme-update branch with two commits adding to the Target Users section, opened pull request #6, and reviewed and merged Julia's pull request #4 |
 
 ## Team Reflection
 
