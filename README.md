@@ -20,3 +20,6 @@ Course notes, lecture slides and past exams are currently scattered across Whats
 - Faster access to materials, especially before exams.
 - One organized source instead of scattered groups.
 - Fewer duplicate files and less time wasted searching.
+
+## Current Status
+Idea definition stage. The upload and search flows are being drafted in Issues #2 and #3.
