@@ -2,7 +2,7 @@
 
 | Name | GitHub Username | Contribution |
 | --- | --- | --- |
-| Julia Makram | joliamakram30-creator | Created the repository, wrote the README, opened the three issues, and opened the first pull request , and reviewed, approved, and merged pull requests #6 and #7|
+| Julia Makram | joliamakram30-creator | Created the repository and the initial README, and opened issues #1, #2 and #3. Created the feature/add-benefits branch, added the Current Status section to the README, and opened pull request #4. Wrote the Team Contributions section and the Team Reflection section. Reviewed, approved and merged pull requests #6 and #7.|
 | Mariam Tarek | mariamtarek6-lab | Accepted the collaborator invite, opened Issue #5, created the feature/readme-update branch with two commits adding to the Target Users section, opened pull request #6, and reviewed and merged Julia's pull request #4 |
 
 ## Team Reflection
